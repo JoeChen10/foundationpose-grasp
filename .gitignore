@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+*.ckpt
+*.pth
+*.bin
+checkpoints/
+weights/
+data/
+*.log
+.idea/
+.vscode/
